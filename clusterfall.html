@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clusterfall — Matt Skillman</title>
+<meta name="description" content="A hands-on Kubernetes game that grades work on a real cluster.">
+<meta name="theme-color" content="#faf3e5">
+<link rel="canonical" href="https://mtskillman.github.io/clusterfall.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clusterfall — Matt Skillman">
+<meta property="og:description" content="A hands-on Kubernetes game that grades work on a real cluster.">
+<meta property="og:url" content="https://mtskillman.github.io/clusterfall.html">
+<meta property="og:image" content="https://mtskillman.github.io/assets/portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matt Skillman, cloud architect and software engineer in Anchorage, Alaska">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head><body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="wrap mast">
+  <a class="brand" href="index.html#top"><img src="assets/mark.svg" width="50" height="34" alt="">Matt Skillman</a>
+  <button class="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false" hidden><svg aria-hidden="true" class="i menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="i close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+  <nav id="nav" aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#projects">Projects</a><a href="index.html#writing">Writing</a><a href="index.html#about">About</a></nav>
+  <a href="#contact" class="contact-link">Get in touch <svg aria-hidden="true" class="i ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</div></header>
+<main id="main">
+    <article class="story">
+      <div class="prose">
+        <a class="more" href="index.html#projects"><svg aria-hidden="true" class="i back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m8-8-8 8 8 8"/></svg> Projects</a>
+        <div class="category">Local game</div>
+        <h1>Clusterfall</h1>
+        <p class="lede">A hands-on Kubernetes game that grades work on a real cluster.</p>
+      </div>
+      <figure class="screenshot">
+        <a href="assets/clusterfall.png" title="Open full-size image"><img src="assets/clusterfall.png" width="1440" height="1000" alt="Clusterfall’s campaign board with the Going Viral mission selected."></a>
+        <figcaption>Clusterfall’s campaign board with the Going Viral mission selected. <a href="assets/clusterfall.png">Full size <svg aria-hidden="true" class="i ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></figcaption></figure>
+      <div class="prose copy">
+        <h2>A reason to open a terminal</h2><p>I wanted to get better at Kubernetes without spending every evening reading another study guide. So I built a game around my three-node lab. Clusterfall gives me a mission, opens a shell and checks what’s actually running when I’m done.</p><h2>One example from the lab</h2><aside><b>Cold Start</b><p>Create a Deployment called <code>web</code> with two ready replicas of <code>nginx:stable-alpine</code>.</p></aside>
+<p>The game can check the Deployment, image and ready replica count. I can use a manifest or a command. If the Pods won’t start, I have to find out why.</p><h2>Practice on my own terms</h2><p>There are 40 missions, two timed mock exams and a practice mode with hints and an optional AI tutor. Each attempt gets its own namespace. The game checks the cluster identity and namespace ownership before cleanup.</p><p>Clusterfall runs on my Mac and my own lab. The live cluster stays private.</p>
+        <a class="next" href="agents.html"><span class="kicker">Up next</span>
+        <strong>Agent workflows on AWS <svg aria-hidden="true" class="i right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></strong></a>
+      </div>
+    </article></main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="end"><div><span class="kicker">Get in touch</span>
+    <h2>Let’s talk<span>.</span></h2>
+    <p>Have a question about my work? Send me a note on LinkedIn.</p></div>
+    <div class="channels"><a href="https://www.linkedin.com/in/matthew-skillman-alaska/"><svg aria-hidden="true" class="i linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2zm1.6 8.1v10.5h3.2V9.1zm1.6-5.3a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zm4 5.3v10.5h3.25v-5.2c0-1.4.27-2.76 2.0-2.76 1.7 0 1.75 1.59 1.75 2.86v5.1h3.25v-5.8c0-2.85-.62-5.01-3.91-5.01-1.57 0-2.65.87-3.1 1.7h-.05V9.1z"/></svg> LinkedIn <svg aria-hidden="true" class="i ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <a href="https://github.com/mtskillman"><svg aria-hidden="true" class="i github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.69-3.91-1.38-3.91-1.38-.53-1.35-1.3-1.7-1.3-1.7-1.05-.73.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.46-2.31 1.2-3.12-.12-.29-.52-1.47.12-3.09 0 0 .98-.32 3.2 1.19a11.03 11.03 0 0 1 5.83 0c2.22-1.51 3.19-1.19 3.19-1.19.64 1.62.24 2.8.12 3.09.75.81 1.2 1.85 1.2 3.12 0 4.46-2.71 5.44-5.3 5.73.42.37.79 1.07.79 2.15v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> GitHub <svg aria-hidden="true" class="i ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></div>
+    <div class="colophon"><span>© 2026 Matt Skillman</span><a href="#top">Back to top <svg aria-hidden="true" class="i up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a></div>
+  </div>
+</footer>
+</body></html>
